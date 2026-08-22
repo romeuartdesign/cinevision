@@ -1,0 +1,117 @@
+/* ====================================================================
+   CINE VISION — BASE
+   Reset, tipografia, ritmo escuro/claro, letterbox, nav e reveal.
+   ==================================================================== */
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--graphite);
+    color:var(--on-dark);
+    font-family:var(--font);
+    font-weight:400;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  ::selection{background:var(--red);color:var(--ice);}
+
+  /* ---------- tipografia: Monrope Bold para titulos ---------- */
+  h1,h2,h3{
+    font-family:var(--font);
+    font-weight:700;
+    letter-spacing:-0.025em;
+    line-height:1.02;
+    text-transform:uppercase;
+  }
+  p,li,a,span,div{font-family:var(--font);}
+
+  /* eyebrow editorial — Monrope Regular, tracking largo */
+  .mono{
+    font-family:var(--font);
+    font-weight:400;
+    letter-spacing:0.20em;
+    text-transform:uppercase;
+  }
+
+  /* ====================================================================
+     RITMO VISUAL — alternancia escuro / claro
+     ==================================================================== */
+  .theme-dark{background:var(--graphite); color:var(--on-dark);}
+  .theme-dark h1,.theme-dark h2,.theme-dark h3{color:var(--ice);}
+  .theme-dark p,.theme-dark li,.theme-dark .quote{color:var(--on-dark-muted);}
+
+  .theme-light{background:var(--ice); color:var(--on-light);}
+  .theme-light h1,.theme-light h2,.theme-light h3{color:var(--graphite);}
+  .theme-light p,.theme-light li,.theme-light .quote{color:var(--on-light-muted);}
+  .theme-light.alt{background:var(--gray);}
+
+  /* ---------- letterbox + progresso ---------- */
+  .letterbox{
+    position:fixed; left:0; right:0; height:clamp(10px,3vw,28px);
+    background:var(--graphite-deep); z-index:60; pointer-events:none;
+    transition:transform 1.4s cubic-bezier(.16,1,.3,1);
+  }
+  .letterbox.top{top:0; transform:translateY(0);}
+  .letterbox.bottom{bottom:0; transform:translateY(0);}
+  body.loaded .letterbox.top{transform:translateY(-100%);}
+  body.loaded .letterbox.bottom{transform:translateY(100%);}
+
+  .progress{
+    position:fixed; top:0; left:0; height:2px; background:var(--red-impact);
+    width:0%; z-index:70; transition:width .1s linear;
+  }
+
+  /* ---------- nav ---------- */
+  nav{
+    position:fixed; top:0; left:0; right:0; z-index:50;
+    display:flex; align-items:center; justify-content:space-between;
+    padding:26px clamp(24px,5vw,64px);
+    mix-blend-mode:difference;
+  }
+  /* logo pequena e discreta */
+  .logo-mark{
+    font-family:var(--font); font-weight:700; font-size:15px;
+    letter-spacing:0.16em; color:#fff; text-transform:uppercase;
+  }
+  .logo-mark span{color:#fff; font-weight:400;}
+  .nav-links{display:flex; gap:30px;}
+  .nav-links a{
+    color:#fff; text-decoration:none; font-size:11px;
+    font-family:var(--font); font-weight:400;
+    letter-spacing:0.16em; text-transform:uppercase;
+    opacity:0.72; transition:opacity .3s;
+  }
+  .nav-links a:hover{opacity:1;}
+  @media (max-width:720px){ .nav-links{display:none;} }
+
+  /* ---------- eyebrow / scene labels ---------- */
+  .scene-tag{
+    font-family:var(--font); font-weight:400; font-size:11px;
+    letter-spacing:0.24em; text-transform:uppercase; color:var(--red-impact);
+    display:flex; align-items:center; gap:10px; margin-bottom:24px;
+  }
+  .scene-tag::before{content:'';width:26px;height:1px;background:var(--red-impact);display:inline-block;}
+  .theme-light .scene-tag{color:var(--red);}
+  .theme-light .scene-tag::before{background:var(--red);}
+
+  section{position:relative; width:100%;}
+
+
+  /* ---------- slots de midia (assets externos) ---------- */
+  .bg-video{background:var(--graphite-deep);}
+  .media-empty{
+    position:absolute; inset:0; z-index:2; display:flex;
+    align-items:center; justify-content:center;
+    background:
+      repeating-linear-gradient(135deg, rgba(246,246,246,0.022) 0 2px, transparent 2px 9px),
+      var(--graphite-deep);
+  }
+  .media-empty span{
+    font-family:var(--font); font-weight:400; font-size:10px;
+    letter-spacing:0.26em; text-transform:uppercase;
+    color:rgba(246,246,246,0.30); text-align:center; padding:0 24px;
+  }
+
+  [data-reveal]{opacity:0; transform:translateY(28px); transition:opacity .9s cubic-bezier(.16,1,.3,1), transform .9s cubic-bezier(.16,1,.3,1);}
+  [data-reveal].in{opacity:1; transform:translateY(0);}

@@ -1,0 +1,13 @@
+CINE VISION — public/assets/fonts/
+
+Coloque aqui os arquivos da Monrope. O CSS procura .ttf primeiro
+e .otf como alternativa:
+
+  Monrope-Thin.ttf      (ou .otf)
+  Monrope-Light.ttf     (ou .otf)
+  Monrope-Regular.ttf   (ou .otf)
+  Monrope-Medium.ttf    (ou .otf)
+  Monrope-SemiBold.ttf  (ou .otf)
+  Monrope-Bold.ttf      (ou .otf)
+
+Sem esses arquivos o navegador usa uma fonte substituta do sistema.

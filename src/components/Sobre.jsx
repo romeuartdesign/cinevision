@@ -23,7 +23,9 @@ export default function Sobre() {
         </div>
 
         <div className="about-right">
-          <img className="about-photo" src={IMAGES.sobre} alt={SOBRE.tag} />
+          <div className="about-photo-frame">
+            <img className="about-photo" src={IMAGES.sobre} alt={SOBRE.tag} />
+          </div>
 
           <div className="about-highlight">
             {SOBRE.destaque.map((linha) => (

@@ -24,7 +24,7 @@ export const SOBRE = {
   tag: 'Sobre a CineVision',
   titulo: ['SOMOS APAIXONADOS', 'POR CONTAR', 'HISTÓRIAS REAIS.'],
   texto:
-    'Cada clique e cada cena são feitos com propósito, sensibilidade e excelência, através das lentes — para que você reviva seu melhor dia sempre que assistir.',
+    'Cada clique e cada cena são feitos com propósito, sensibilidade e excelência, através das lentes, para que você reviva seu melhor dia sempre que assistir.',
   destaque: ['MAIS QUE REGISTROS,'],
   destaqueEnfase: 'CRIAMOS MEMÓRIAS.',
 };
@@ -43,7 +43,7 @@ export const CENAS = [
     quote:
       'Ensaios e registros de casal com direção leve, natural e cinematográfica.',
     texto:
-      'Da timidez do primeiro olhar à intimidade de um gesto guardado a dois — conduzimos cada ensaio sem poses forçadas, com tempo para o casal simplesmente existir em frente às lentes. O resultado é um registro que parece lembrança, não fotografia.',
+      'Da timidez do primeiro olhar à intimidade de um gesto guardado a dois, conduzimos cada ensaio sem poses forçadas, com tempo para o casal simplesmente existir em frente às lentes. O resultado é um registro que parece lembrança, não fotografia.',
     tema: 'theme-dark',
   },
   {
@@ -134,5 +134,5 @@ export const CONTATO = {
 
 export const RODAPE = {
   slogan: 'Filmes que marcam. Momentos que ficam.',
-  local: 'São Luís — MA',
+  local: 'São Luís, MA',
 };

@@ -42,6 +42,8 @@ export const CENAS = [
     titulo: ['DOIS OLHARES.', 'UMA HISTÓRIA.'],
     quote:
       'Ensaios e registros de casal com direção leve, natural e cinematográfica.',
+    texto:
+      'Da timidez do primeiro olhar à intimidade de um gesto guardado a dois — conduzimos cada ensaio sem poses forçadas, com tempo para o casal simplesmente existir em frente às lentes. O resultado é um registro que parece lembrança, não fotografia.',
     tema: 'theme-dark',
   },
   {

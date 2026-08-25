@@ -9,11 +9,11 @@ import Impacto from './components/Impacto';
 import CardScene from './components/CardScene';
 import Pacotes from './components/Pacotes';
 import Drone from './components/Drone';
-import Fechamento from './components/Fechamento';
 import Contato from './components/Contato';
 import Rodape from './components/Rodape';
 
 import { CENAS } from './data/content';
+import { IMAGES } from './data/assets';
 
 export default function App() {
   usePageLoaded();
@@ -30,12 +30,11 @@ export default function App() {
       <Hero />
       <Sobre />
       <Impacto />
-      <CardScene {...cena('casais')} />
-      <CardScene {...cena('casamentos')} />
+      <CardScene {...cena('casais')} imagem={IMAGES.casais} />
+      <CardScene {...cena('casamentos')} imagens={IMAGES.casamentos} />
       <Pacotes />
       <Drone />
-      <CardScene {...cena('eventos')} />
-      <Fechamento />
+      <CardScene {...cena('eventos')} imagens={IMAGES.eventos} />
       <Contato />
       <Rodape />
     </>

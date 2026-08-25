@@ -2,6 +2,7 @@ import { Fragment } from 'react';
 import Section from './Section';
 import SceneTag from './SceneTag';
 import { SOBRE } from '../data/content';
+import { IMAGES } from '../data/assets';
 
 export default function Sobre() {
   return (
@@ -21,14 +22,18 @@ export default function Sobre() {
           <p>{SOBRE.texto}</p>
         </div>
 
-        <div className="about-highlight">
-          {SOBRE.destaque.map((linha) => (
-            <Fragment key={linha}>
-              {linha}
-              <br />
-            </Fragment>
-          ))}
-          <em>{SOBRE.destaqueEnfase}</em>
+        <div className="about-right">
+          <img className="about-photo" src={IMAGES.sobre} alt={SOBRE.tag} />
+
+          <div className="about-highlight">
+            {SOBRE.destaque.map((linha) => (
+              <Fragment key={linha}>
+                {linha}
+                <br />
+              </Fragment>
+            ))}
+            <em>{SOBRE.destaqueEnfase}</em>
+          </div>
         </div>
       </div>
     </Section>

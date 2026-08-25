@@ -6,7 +6,7 @@ export default function Nav() {
   return (
     <nav>
       <div className="logo-mark">
-        CINE<span>VISION</span>
+        Cine<span>vision</span>
       </div>
       <div className="nav-links">
         {NAV_LINKS.map((l) => (
